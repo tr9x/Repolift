@@ -1,0 +1,16 @@
+# build output
+/build/
+/cmake-build-*/
+/compile_commands.json
+.cache/
+
+# makepkg work files and results
+/src/
+/pkg/
+*.pkg.tar.*
+*.log
+
+# editors
+.idea/
+.vscode/
+*.user

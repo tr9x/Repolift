@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=RepoLift
+GenericName=GitHub uploader
+GenericName[pl]=Wysyłanie projektów na GitHub
+Comment=Upload local folders to GitHub, sync changes and publish releases with SSH keys
+Comment[pl]=Wysyłaj foldery na GitHub, synchronizuj zmiany i publikuj wydania z użyciem kluczy SSH
+Exec=repolift %f
+Icon=repolift
+Terminal=false
+StartupNotify=true
+StartupWMClass=repolift
+Categories=Development;RevisionControl;Qt;KDE;
+Keywords=github;git;upload;repository;ssh;release;commit;push;
+Keywords[pl]=github;git;wysyłanie;repozytorium;ssh;wydanie;commit;push;
